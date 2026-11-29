@@ -1,7 +1,7 @@
 {
   "status": "PASS_ALL_NINE_TABLES_AND_BOLD_CELLS_MATCH",
   "numeric_cells_checked": 241,
-  "abstract_word_count_regex": 226,
+  "abstract_word_count_regex": 227,
   "references": 26,
   "tables": 9,
   "figures": 4,
@@ -1333,6 +1333,6 @@
       "matched": true
     }
   ],
-  "tex_sha256": "ed6beaf211dcd97216a370042e0f05dc8ff59659f005c76f691b34524c886732",
+  "tex_sha256": "68eac99edd166a08f4338283652d1ddae4ec8a2c6f7c26a671673ecee5ee5d94",
   "log_issues": []
 }

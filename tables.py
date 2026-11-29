@@ -82,7 +82,7 @@ def main(output):
           [[m, *summary("positions3", m, metrics), costs[m][0], f"{costs[m][1]/1e6:.6f}"] for m in PLACES])
     for table, keys in [(7, OVERLAP), (8, ERRORS)]:
         write(f"table{table}", ["dataset", "model", *keys],
-              [[ds, m, *summary(ds, m, keys)] for ds in ("KSDD1", "DeepCrack", "MSD", "AITEX")
+              [[ds, m, *summary("DeepCrack_all6" if ds == "DeepCrack" else ds, m, keys)] for ds in ("KSDD1", "DeepCrack", "MSD", "AITEX")
                for m in ("FastSDNet", "FSD_StripContext")])
     timing = json.loads((ROOT / "results/forward_timings.json").read_text())
     rows = []

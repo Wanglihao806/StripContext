@@ -1,10 +1,27 @@
 {
-  "status": "PASS_RELEASE_DATA_SCOPE_AND_ALL_TIMING_BLOCK_RECOUNT",
-  "all_50_timing_blocks_checked": true,
-  "all_six_DeepCrack_pairs_retained": true,
-  "reported_DeepCrack_matches_top3_paired_IoU_gains": true,
-  "prepared_splits_match_full_manifests": true,
-  "preparation_subset_only": true,
+  "status": "PASS_V11_ALL_SIX_DEEPCRACK_PAIRS",
+  "revision": "v11",
+  "date": "2026-11-29",
+  "DeepCrack_reported_pair_count": 6,
+  "DeepCrack_seeds": [
+    295510014,
+    1159464494,
+    1308209787,
+    1567314912,
+    1606310458,
+    1747911317
+  ],
+  "DeepCrack_rows": 12,
+  "AITEX_corrected_split_pairs": 3,
+  "source_per_seed_csv_unchanged": true,
+  "model_training_preparation_recipe_and_split_files_unchanged": true,
+  "new_training": false,
+  "new_test_evaluation": false,
+  "new_GPU_measurement": false,
   "full_retraining_from_portable_release": false,
-  "public_upload_performed": false
+  "public_upload_performed": false,
+  "historical_verification": "history_v9 contains previous-scope checks; these do not describe the v11 manuscript.",
+  "current_table_check": "table_and_text_verification.json",
+  "current_layout_check": "pdf_layout_verification.json",
+  "previous_source_checks": "Portable model, bounded preparation and timing checks are retained from the earlier release; they were not rerun."
 }

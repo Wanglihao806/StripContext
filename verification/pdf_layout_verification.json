@@ -1,71 +1,72 @@
 {
-  "status": "PASS_TEN_BODY_PAGES_TWO_REFERENCE_PAGES_NO_OFF_PAGE_TEXT",
-  "total_pages": 12,
+  "status": "PASS_TEN_BODY_PAGES_TWO_REFERENCE_PAGES",
+  "pages": 12,
   "body_pages": 10,
   "reference_pages": 2,
-  "pdf_sha256": "84518009a6f4345e6dcb940ad47460377c76ece0c5b2f68e9d61656e0f683878",
+  "pdf_sha256": "3daa1872466a2e410571d97e563727f22b9b5ecc8cfaf9a53aeff5d6781a6ab2",
+  "out_of_page_text": [],
   "page_index": [
     {
       "page": 1,
-      "first_text": "StripContext: Fusing Local and Directional Context for\nSurface Defect Segmentation\nAbstract\nSurface defect seg",
-      "last_text": "lap, small-defect recall, misses, and\nfalse alarms distinguish segmentation gains from\ninspection benefits.\n1\n"
+      "first": "StripContext: Fusing Local and Directional Context for\nSurface Defect Segmentation\nAbstract\nSurface defect seg",
+      "last": " train-\ning on four additional datasets examines appli-\ncability. Overlap, small-defect recall, misses, and\nfalse alarms distinguish segmentation gains from\ninspection benefits.\n1\n"
     },
     {
       "page": 2,
-      "first_text": "2 Related work\n2.1 Lightweight surface defect\nsegmentation\nFDSNeT separates feature extraction into two\nbranch",
-      "last_text": "g first compresses each strip, and filtering\nthen aggregates adjacent strips along the retained\ncoordinate:\n2\n"
+      "first": "2 Related work\n2.1 Lightweight surface defect\nsegmentation\nFDSNeT separates feature extraction into two\nbranch",
+      "last": "pplies a 3×3 depthwise filter\nto Z. The directional branches apply 3 × 1 and\n1 × 3 depthwise filters to A and B, respectively.\nPooling first compresses each strip, and filtering\n2\n"
     },
     {
       "page": 3,
-      "first_text": "RGB input\n3 \u00d7 512 \u00d7 256\n2 stride-2 convs\n16 \u00d7 128 \u00d7 64\nE1\n16 \u00d7 128 \u00d7 64\nE2\n32 \u00d7 64 \u00d7 32\nE3\n32 \u00d7 32 \u00d7 16\nStripC",
-      "last_text": "m a workpiece containing\na pixel-identical test copy. The resulting partition\ncontains 391 views (Table 1).\n3\n"
+      "first": "RGB input\n3 × 512 × 256\n2 stride-2 convs\n16 × 128 × 64\nE1\n16 × 128 × 64\nE2\n32 × 64 × 32\nE3\n32 × 32 × 16\nStripC",
+      "last": "o\nKSDD2 checkpoint is transferred.\nKSDD1 includes duplicate views, with 383 dis-\ntinct pixel arrays among 399 images. We retained\nthe official fold 0 test set and excluded eight\n3\n"
     },
     {
       "page": 4,
-      "first_text": "H = 32, W = 16 for a 512 \u00d7 256 input\nE3 input X\n32 \u00d7 H \u00d7 W\n1\u00d71 projection\nZ: 16 \u00d7 H \u00d7 W\nLocal branch L\n3\u00d73 DWC",
-      "last_text": " parallel.\nValidation foreground IoU selected the check-\npoint, retaining the earlier epoch for ties within\n4\n"
+      "first": "H = 32, W = 16 for a 512 × 256 input\nE3 input X\n32 × H × W\n1×1 projection\nZ: 16 × H × W\nLocal branch L\n3×3 DWC",
+      "last": "pendently had\nprobability 0.3. Image and mask resizing used\nbilinear and nearest-neighbor interpolation. ECA\nretained this recipe, with up to three independent\njobs in parallel.\n4\n"
     },
     {
       "page": 5,
-      "first_text": "10\u22128. Testing applied argmax to the main out-\nput without post-processing or threshold tun-\ning. KSDD2 channel",
-      "last_text": "e three\npaired runs with the largest test-IoU gains among\nsix completed runs. All six pairs are retained in\n5\n"
+      "first": "Validation foreground IoU selected the check-\npoint, retaining the earlier epoch for ties within\n10−8. Testing",
+      "last": "coder outputs unchanged. They evaluate\ncomponent and placement trade-offs, respectively.\nDeepCrack includes all six completed pairs;\nKSDD1, MSD, and corrected AITEX each include\n5\n"
     },
     {
       "page": 6,
-      "first_text": "Table 2 Segmentation performance on KSDD2\nMethod\nIoU \u2191\nDice \u2191\nP \u2191\nR \u2191\nsmallR \u2191\nFastSDNet\n65.17 \u00b1 2.22\n78.90 \u00b1 ",
-      "last_text": "te coverage and excess foreground. Dif-\nferent error criteria can therefore favor different\nbranch subsets.\n6\n"
+      "first": "Table 2 Segmentation performance on KSDD2\nMethod\nIoU ↑\nDice ↑\nP ↑\nR ↑\nsmallR ↑\nFastSDNet\n65.17 ± 2.22\n78.90 ± ",
+      "last": "erent error criteria can therefore favor different\nbranch subsets.\n5.3 Module placement\nPlacement at E3 yielded the highest mean IoU\n(68.11%) and Dice (81.02%; Table 6) with the\n6\n"
     },
     {
       "page": 7,
-      "first_text": "Table 4 Segmentation performance in the branch ablation\nConfiguration\nIoU \u2191\nDice \u2191\nP \u2191\nR \u2191\nsmallR \u2191\nFastSDNet\n",
-      "last_text": "e small-defect images. This observed\nzero complete-miss count does not establish zero\nproduction miss risk.\n7\n"
+      "first": "Table 4 Segmentation performance in the branch ablation\nConfiguration\nIoU ↑\nDice ↑\nP ↑\nR ↑\nsmallR ↑\nFastSDNet\n",
+      "last": "image false\nalarms cannot be evaluated.\nMSD paired gains were 1.394±0.872 pp in IoU\nand 5.184±7.002 pp in smallR. Normal pixel FPR\nchanged little (0.014852% to 0.014886%), while\n7\n"
     },
     {
       "page": 8,
-      "first_text": "Table 7 Segmentation performance after dataset-specific training from scratch\nDataset\nMethod\nIoU \u2191\nDice \u2191\nP \u2191\n",
-      "last_text": "sks were checked against saved counts. These\nselected cases explain possible outcomes, not their\nfrequency.\n8\n"
+      "first": "Table 7 Segmentation performance after dataset-specific training from scratch\nDataset\nMethod\nIoU ↑\nDice ↑\nP ↑\n",
+      "last": "eed ranking. All batch-16 configura-\ntions passed the timing-stability checks. StripCon-\ntext throughput was 759.153 ± 5.393 images/s\nversus 763.352 ± 8.751 for FastSDNet. These\n8\n"
     },
     {
       "page": 9,
-      "first_text": "Input\nGround truth\nFastSDNet\nSPM\nCA\nECA\nStripContext\n(a) KSDD2: 20236\nIoU 17.0%\nIoU 42.7%\nIoU 1.5%\nIoU 0.0%\nIo",
-      "last_text": "B more peak\nmemory. ECA used only three extra parameters,\nyet had a similar observed median latency (15.971\n9\n"
+      "first": "Input\nGround truth\nFastSDNet\nSPM\nCA\nECA\nStripContext\n(a) KSDD2: 20236\nIoU 17.0%\nIoU 42.7%\nIoU 1.5%\nIoU 0.0%\nIo",
+      "last": "ses illustrate outcomes, not average performance\nsession-specific, four-head measurements exclude\nthe inspection pipeline and do not establish sus-\ntained deployment throughput.\n9\n"
     },
     {
       "page": 10,
-      "first_text": "Table 9 Model size and inference cost for a single 512 \u00d7 256 input\nModel\nParameters \u2193\nConv. MACs\nM \u2193\nMedian la",
-      "last_text": "\nadditions\nare\npend-\ning\npublic\nupload.\nUpstream\nFastSDNet:\nhttps://github.com/Wanglaoban3/Fast-SDNet\n[3].\n10\n"
+      "first": "Table 9 Model size and inference cost for a single 512 × 256 input\nModel\nParameters ↓\nConv. MACs\nM ↓\nMedian la",
+      "last": "ontext\n(source\nsnap-\nshot\n1c07b25).\nThe\naccompanying\npackage\nupdates\nDeepCrack\naggregation\nto\nall\nsix\npairs. Upstream FastSDNet: https://github.com/\nWanglaoban3/Fast-SDNet [3].\n10\n"
     },
     {
       "page": 11,
-      "first_text": "References\n[1] Ronneberger, O., Fischer, P., Brox, T.:\nU-Net: Convolutional Networks for\nBiomedical Image Segm",
-      "last_text": "omputer Vision and\nPattern Recognition (CVPR), pp.\n6230\u20136239 (2017).\nhttps://doi.org/10.1109/CVPR.2017.660\n11\n"
+      "first": "References\n[1] Ronneberger, O., Fischer, P., Brox, T.:\nU-Net: Convolutional Networks for\nBiomedical Image Segm",
+      "last": " Jia, J.:\nPyramid Scene Parsing Network. In: 2017\nIEEE Conference on Computer Vision and\nPattern Recognition (CVPR), pp.\n6230–6239 (2017).\nhttps://doi.org/10.1109/CVPR.2017.660\n11\n"
     },
     {
       "page": 12,
-      "first_text": "[14] Chen, L.C., Zhu, Y., Papandreou, G.,\nSchroff, F., Adam, H.: Encoder-Decoder\nwith Atrous Separable Convolu",
-      "last_text": "e 5th International\nConference on Learning Representations\n(ICLR) (2017).\nhttps://arxiv.org/abs/1608.03983\n12\n"
+      "first": "[14] Chen, L.C., Zhu, Y., Papandreou, G.,\nSchroff, F., Adam, H.: Encoder-Decoder\nwith Atrous Separable Convolu",
+      "last": " Stochastic\nGradient Descent with Warm Restarts. In:\nProceedings of the 5th International\nConference on Learning Representations\n(ICLR) (2017).\nhttps://arxiv.org/abs/1608.03983\n12\n"
     }
   ],
-  "out_of_page_spans": [],
-  "visual_review": "PASS_ALL_12_RENDERED_PAGES_REVIEWED; full-size checks cover all tables, equations, four figures and both reference pages; no clipping or overlap observed"
+  "visual_review": "PASS_ALL_12_RENDERED_PAGES_REVIEWED",
+  "visual_review_scope": "Text, equations, figures, tables, reference links, margins and page breaks inspected at page resolution."
 }
