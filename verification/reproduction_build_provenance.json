@@ -1,0 +1,16 @@
+{
+  "source": "Original GitHub upload package plus frozen completed experiment records",
+  "eca_analysis_sha256": "71112f257d3140a6015b94a0f5bf813ca048bf77e1eaadcf908dadf99f022592",
+  "old_results_retained": true,
+  "all_six_DeepCrack_pairs_retained": true,
+  "accuracy_retests": 0,
+  "training_runs": 0,
+  "files_updated": [
+    "models.py",
+    "tables.py",
+    "per_seed.csv",
+    "datasets.json",
+    "splits"
+  ],
+  "github_upload_performed": false
+}

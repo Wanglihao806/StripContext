@@ -1,0 +1,75 @@
+{
+  "status": "PASS_16_CPU_FORWARDS_PORTABLE_SOURCE_EQUIVALENCE",
+  "records": [
+    {
+      "model": "FastSDNet",
+      "seed": 1261985776,
+      "parameters": 66960,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    },
+    {
+      "model": "FSD_StripContext",
+      "seed": 1261985776,
+      "parameters": 68256,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    },
+    {
+      "model": "FSD_E3SPM",
+      "seed": 1261985776,
+      "parameters": 74288,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    },
+    {
+      "model": "FSD_E3CoordAtt",
+      "seed": 1261985776,
+      "parameters": 67816,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    },
+    {
+      "model": "FSD_E3ECA",
+      "seed": 1261985776,
+      "parameters": 66963,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    },
+    {
+      "model": "FSD_E3ECA",
+      "seed": 1927119363,
+      "parameters": 66963,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    },
+    {
+      "model": "FSD_E3ECA",
+      "seed": 42,
+      "parameters": 66963,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    },
+    {
+      "model": "FSD_E3ECA",
+      "seed": 2026,
+      "parameters": 66963,
+      "initial_state_exact": true,
+      "rng_exact": true,
+      "all_four_outputs_exact": true
+    }
+  ],
+  "forwards": 16,
+  "optimizer_updates": 0,
+  "GPU_queries": 0,
+  "raw_data_reads": 0,
+  "checkpoint_reads": 0,
+  "scope": "Initial-state and CPU forward equivalence; not a fresh end-to-end training reproduction"
+}

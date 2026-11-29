@@ -6,6 +6,7 @@ import torch.nn.functional as F
 from third_party.fastsdnet.fastsdnet import FastSDNet
 from third_party.SPNet.models import resnet as SP
 from third_party.CoordAttention import coordatt as CA
+from third_party.ECANet.eca_module import eca_layer
 
 def up(x,size):return F.interpolate(x,size=size,mode='bilinear',align_corners=True)
 
@@ -68,7 +69,7 @@ BRANCHES = {
     "FSD_StripLocalRow": ("local", "row"),
     "FSD_StripLocalColumn": ("local", "column"),
 }
-VARIANTS = ("FastSDNet", "FSD_StripContext", "FSD_E3SPM", "FSD_E3CoordAtt",
+VARIANTS = ("FastSDNet", "FSD_StripContext", "FSD_E3SPM", "FSD_E3CoordAtt", "FSD_E3ECA",
             *BRANCHES, "FSD_StripAtE1", "FSD_StripAtE2", "FSD_StripAtE2E3")
 
 
@@ -88,6 +89,8 @@ class DecoderContext(nn.Module):
                 block = SPM()
             elif name == "FSD_E3CoordAtt":
                 block = coordinate_attention()
+            elif name == "FSD_E3ECA":
+                block = eca_layer(channel=32, k_size=3)
             else:
                 block = StripContext()
             if self.index == 0:

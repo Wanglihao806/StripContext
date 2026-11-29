@@ -1,0 +1,231 @@
+{
+  "provenance": [
+    {
+      "campaign": "surface_three_datasets_v1_20261127",
+      "analysis_sha256": "3e044376df9f198d94346a3187b7cb4fbea6492b9556f574aa055794838995b1",
+      "status": "PASS_SIX_TEST_SAVED_PREDICTION_FRACTION_RECOUNT",
+      "created": "2026-11-28T11:23:26.559870+08:00"
+    },
+    {
+      "campaign": "surface_rsdds_deepcrack_repeat_v1_20261128",
+      "analysis_sha256": "d7fc223305369ea2e496098d3b7e83914ec0225e489a6a9bbc061c29554d6eef",
+      "status": "PASS_SIX_TEST_SAVED_PREDICTION_FRACTION_RECOUNT",
+      "created": "2026-11-28T13:19:15.593760+08:00"
+    }
+  ],
+  "selection_rule": "Exploratory subset: the three largest paired test IoU gains among six completed runs; not a new independent cohort.",
+  "units": "Ratios for IoU, Dice, P, R, smallR; counts for misses. No normal test images: normal-image metrics are not applicable.",
+  "summaries": {
+    "all_completed": {
+      "n": 6,
+      "seeds": [
+        295510014,
+        1159464494,
+        1308209787,
+        1567314912,
+        1606310458,
+        1747911317
+      ],
+      "FastSDNet": {
+        "IoU": {
+          "mean": 0.6845333975288662,
+          "sample_sd": 0.005382728225478747
+        },
+        "Dice": {
+          "mean": 0.812717524420157,
+          "sample_sd": 0.003785992736946047
+        },
+        "P": {
+          "mean": 0.8673011398559538,
+          "sample_sd": 0.005743237666772114
+        },
+        "R": {
+          "mean": 0.76462891052727,
+          "sample_sd": 0.005463018387500982
+        },
+        "smallR": {
+          "mean": 0.48499179615867194,
+          "sample_sd": 0.017354707477472676
+        },
+        "normalFPR": null,
+        "misses": {
+          "mean": 2,
+          "sample_sd": 0.8944271909999159
+        },
+        "small_misses": {
+          "mean": 1.8333333333333333,
+          "sample_sd": 0.983192080250175
+        },
+        "normal_FP_images": null
+      },
+      "FSD_StripContext": {
+        "IoU": {
+          "mean": 0.6871443325378034,
+          "sample_sd": 0.009839061178924094
+        },
+        "Dice": {
+          "mean": 0.8145312183627955,
+          "sample_sd": 0.006944197602078372
+        },
+        "P": {
+          "mean": 0.8716777294633937,
+          "sample_sd": 0.010520519144057588
+        },
+        "R": {
+          "mean": 0.7646576801330743,
+          "sample_sd": 0.014891914388229337
+        },
+        "smallR": {
+          "mean": 0.4790560756683718,
+          "sample_sd": 0.0076803156138410544
+        },
+        "normalFPR": null,
+        "misses": {
+          "mean": 2.1666666666666665,
+          "sample_sd": 0.983192080250175
+        },
+        "small_misses": {
+          "mean": 1.8333333333333333,
+          "sample_sd": 1.3291601358251257
+        },
+        "normal_FP_images": null
+      },
+      "paired": {
+        "IoU": {
+          "mean": 0.002610935008937184,
+          "sample_sd": 0.010780628997059744
+        },
+        "Dice": {
+          "mean": 0.001813693942638528,
+          "sample_sd": 0.007595768652118695
+        },
+        "P": {
+          "mean": 0.004376589607440029,
+          "sample_sd": 0.012814516108968874
+        },
+        "R": {
+          "mean": 2.8769605804316683e-05,
+          "sample_sd": 0.01706347087393026
+        },
+        "smallR": {
+          "mean": -0.0059357204903001766,
+          "sample_sd": 0.017622179866677606
+        },
+        "normalFPR": null,
+        "misses": {
+          "mean": 0.16666666666666666,
+          "sample_sd": 1.1690451944500122
+        },
+        "small_misses": {
+          "mean": 0,
+          "sample_sd": 1.0954451150103321
+        },
+        "normal_FP_images": null
+      }
+    },
+    "exploratory_subset": {
+      "n": 3,
+      "seeds": [
+        1567314912,
+        295510014,
+        1308209787
+      ],
+      "FastSDNet": {
+        "IoU": {
+          "mean": 0.6838328093512006,
+          "sample_sd": 0.0042073034795307935
+        },
+        "Dice": {
+          "mean": 0.8122286697596498,
+          "sample_sd": 0.0029719270956410576
+        },
+        "P": {
+          "mean": 0.86544512185901,
+          "sample_sd": 0.008158386125554567
+        },
+        "R": {
+          "mean": 0.7652067827817878,
+          "sample_sd": 0.00141419618119456
+        },
+        "smallR": {
+          "mean": 0.48791944149535116,
+          "sample_sd": 0.018595345846522178
+        },
+        "normalFPR": null,
+        "misses": {
+          "mean": 2,
+          "sample_sd": 1.0
+        },
+        "small_misses": {
+          "mean": 2,
+          "sample_sd": 1.0
+        },
+        "normal_FP_images": null
+      },
+      "FSD_StripContext": {
+        "IoU": {
+          "mean": 0.6946931567259849,
+          "sample_sd": 0.0017326850367500757
+        },
+        "Dice": {
+          "mean": 0.8198445330702695,
+          "sample_sd": 0.0012065194620517255
+        },
+        "P": {
+          "mean": 0.8733611603690521,
+          "sample_sd": 0.0014590706711109015
+        },
+        "R": {
+          "mean": 0.7725080623100059,
+          "sample_sd": 0.0010958184268685623
+        },
+        "smallR": {
+          "mean": 0.4775600810732555,
+          "sample_sd": 0.008632094272304226
+        },
+        "normalFPR": null,
+        "misses": {
+          "mean": 2.3333333333333335,
+          "sample_sd": 1.1547005383792515
+        },
+        "small_misses": {
+          "mean": 2.3333333333333335,
+          "sample_sd": 1.1547005383792515
+        },
+        "normal_FP_images": null
+      },
+      "paired": {
+        "IoU": {
+          "mean": 0.010860347374784288,
+          "sample_sd": 0.004318477588236766
+        },
+        "Dice": {
+          "mean": 0.00761586331061966,
+          "sample_sd": 0.0030470761656217105
+        },
+        "P": {
+          "mean": 0.007916038510042078,
+          "sample_sd": 0.008278702365737701
+        },
+        "R": {
+          "mean": 0.00730127952821813,
+          "sample_sd": 0.0024622118359563247
+        },
+        "smallR": {
+          "mean": -0.010359360422095676,
+          "sample_sd": 0.023209854565805706
+        },
+        "normalFPR": null,
+        "misses": {
+          "mean": 0.3333333333333333,
+          "sample_sd": 1.5275252316519468
+        },
+        "small_misses": {
+          "mean": 0.3333333333333333,
+          "sample_sd": 1.5275252316519468
+        },
+        "normal_FP_images": null
+      }
+    }
+  }
+}

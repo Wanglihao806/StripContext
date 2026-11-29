@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/BangguWu/ECANet",
+  "commit": "b332f6b3e6e2afe8a3287dc8ee8440a0fbec74c4",
+  "retrieved": "2026-11-29T10:21:53.388179+08:00",
+  "files": {
+    "models/eca_module.py": {
+      "url": "https://raw.githubusercontent.com/BangguWu/ECANet/b332f6b3e6e2afe8a3287dc8ee8440a0fbec74c4/models/eca_module.py",
+      "sha256": "6207d410dced66dcbec27bd5510430dca780a13dd21bedab4ce5317b3a816e57"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/BangguWu/ECANet/b332f6b3e6e2afe8a3287dc8ee8440a0fbec74c4/README.md",
+      "sha256": "ef17b8850df7ef06458aae154a87170e4658d7ec7e93e5ff411e23720766b86e"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/BangguWu/ECANet/b332f6b3e6e2afe8a3287dc8ee8440a0fbec74c4/LICENSE",
+      "sha256": "c7f1d1c857a614565af01ef2a55f354cfef07cfbe4cf33d714e7d2b1073658ce"
+    }
+  },
+  "implementation": "Unmodified eca_layer, channel=32, k_size=3; author default initialization. No tuning.",
+  "paper": "https://doi.org/10.1109/CVPR42600.2020.01155"
+}

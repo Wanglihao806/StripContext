@@ -1,0 +1,5 @@
+figure,case,seed,image,crop_left,crop_top,crop_right,crop_bottom,model,tp,fp,fn,full_image_iou
+Fig4,(a) DeepCrack: coverage gain,295510014,data/processed/surface_three_datasets_v1_20261127/DeepCrack/83f1ab5bfbf71d22_00.png,0,105,256,512,FastSDNet,13485,587,11730,0.5226339043485001
+Fig4,(a) DeepCrack: coverage gain,295510014,data/processed/surface_three_datasets_v1_20261127/DeepCrack/83f1ab5bfbf71d22_00.png,0,105,256,512,FSD_StripContext,18413,599,6802,0.7132951111799799
+Fig4,(b) AITEX: small-defect miss,1159464494,data/processed/surface_three_datasets_v1_20261127/AITEX/4e68899bf4559534_13.png,16,348,54,386,FastSDNet,3,1,17,0.14285714285714285
+Fig4,(b) AITEX: small-defect miss,1159464494,data/processed/surface_three_datasets_v1_20261127/AITEX/4e68899bf4559534_13.png,16,348,54,386,FSD_StripContext,0,0,20,0.0

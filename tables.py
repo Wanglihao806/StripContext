@@ -8,7 +8,7 @@ from pathlib import Path
 from statistics import mean, median, stdev
 
 ROOT = Path(__file__).resolve().parent
-MAIN = ["FastSDNet", "FSD_E3SPM", "FSD_E3CoordAtt", "FSD_StripContext"]
+MAIN = ["FastSDNet", "FSD_E3SPM", "FSD_E3CoordAtt", "FSD_E3ECA", "FSD_StripContext"]
 ABLATION = ["FastSDNet", "FSD_StripLocal", "FSD_StripAxes", "FSD_StripLocalRow",
             "FSD_StripLocalColumn", "FSD_StripContext"]
 PLACES = ["FastSDNet", "FSD_StripAtE1", "FSD_StripAtE2", "FSD_StripContext", "FSD_StripAtE2E3"]
@@ -82,16 +82,19 @@ def main(output):
           [[m, *summary("positions3", m, metrics), costs[m][0], f"{costs[m][1]/1e6:.6f}"] for m in PLACES])
     for table, keys in [(7, OVERLAP), (8, ERRORS)]:
         write(f"table{table}", ["dataset", "model", *keys],
-              [[ds, m, *summary(ds, m, keys)] for ds in ("KSDD1", "SD900", "MSD")
+              [[ds, m, *summary(ds, m, keys)] for ds in ("KSDD1", "DeepCrack", "MSD", "AITEX")
                for m in ("FastSDNet", "FSD_StripContext")])
     timing = json.loads((ROOT / "results/forward_timings.json").read_text())
     rows = []
     for m in MAIN:
         blocks = [r for r in timing if r["model"] == m and r["batch"] == 1]
         times = [t for b in blocks for t in b["wall_ms"]]
-        assert len(blocks) == 4 and len(times) == 800
+        if not blocks:
+            rows.append([m,costs[m][0],f"{costs[m][1]/1e6:.6f}","not measured","not measured","not measured"])
+            continue
+        assert len(blocks) in (4,5) and len(times) == len(blocks)*200
         rows.append([m, costs[m][0], f"{costs[m][1]/1e6:.6f}", f"{median(times):.3f}",
-                     f"{percentile(times,.95):.3f}", f"{max(b['single_peak']['allocated_MiB'] for b in blocks):.3f}"])
+                     f"{percentile(times,.95):.3f}", f"{max(max(b[k]['allocated_MiB'] for k in ('single_peak','throughput_peak')) for b in blocks):.3f}"])
     write("table9", ["model","parameters","conv_MACs_M","median_ms","P95_ms","peak_allocated_MiB"], rows)
 
     diffs = []

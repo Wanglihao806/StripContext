@@ -1,0 +1,15 @@
+{
+  "files": {
+    "plan.json": "6042f75eac8793ff9824fa59394376611f35cd287fa5efd611daf544d9f47661",
+    "split_manifest.json": "3dfeaf8de6a776fec6fcedab7004f7cdbd2a429332e544488a6eecc0ee262e68",
+    "data_preparation.json": "1e0e9a61d628d0d8f3473cf1a870824a1a262ad0e032c16eee2c236162016b6e",
+    "reference_snapshot.json": "bb814a7dda81af1095295c210a56496888412fee0e55da3017ca0d91323d1646",
+    "../source_hashes.json": "7b597a02377a2310b61fe82caf15dd085b6b9ba4d15c6f612966d82c75e09893",
+    "../allocation.json": "e877ca3b05f7839688c8b7aacc71284abaa587fa9bcb52850ed2930eda766634",
+    "../user_authorization.json": "95d791302d6a1416c45d098a072e559f7e94517c067348eaff00f252cd07ece0",
+    "../original_comparator_config.json": "9ad7942e8f21168afa7b9ca042468bcaec8086ef050278cbd53a735c52c8ca17",
+    "../recipe_review.json": "7866736f25c393c165036b409f9434a453f6f7c6bd2f6f59c491623b069b82ce",
+    "../numerical_source_review.json": "278a8578dc59123976a971cf47526773ded9290af5cfa10287a88df94d4aa31b",
+    "../control_review.json": "9cd061e9c749f3fed9aff865b440819a59633895f0d5fa22fc076dcf6fc8498c"
+  }
+}

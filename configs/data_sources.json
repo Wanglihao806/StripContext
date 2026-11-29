@@ -12,7 +12,8 @@
   },
   "SD900": {
     "url": "https://github.com/SongGuorong/EDRNet",
-    "commit": "776c590eb90e1eef1c5cf0ea351bb66be5690dc3"
+    "commit": "776c590eb90e1eef1c5cf0ea351bb66be5690dc3",
+    "status": "Historical results retained; not in the current manuscript"
   },
   "MSD": {
     "url": "https://www.kaggle.com/datasets/girish17019/mobile-phone-defect-segmentation-dataset",
@@ -20,5 +21,31 @@
     "archive_sha256": "86bd0b9fc674e57ffbf02370298b07b82e22138a1b8fa6828134beee6e23650c",
     "original": "https://github.com/jianzhang96/MSD",
     "original_byte_identity_verified": false
+  },
+  "DeepCrack": {
+    "url": "https://github.com/yhlleo/DeepCrack",
+    "fixed_manifest": "splits/DeepCrack_manifest.json",
+    "source_audit": "splits/DeepCrack_source_audit.json",
+    "preparation": "prepare_data.py",
+    "excluded_learning_images": 12,
+    "official_test_retained": true
+  },
+  "AITEX": {
+    "url": "https://www.aitex.es/afid/",
+    "fixed_manifest": "splits/AITEX_manifest.json",
+    "source_audit": "splits/AITEX_source_audit.json",
+    "preparation": "prepare_data.py",
+    "source_group_split_before_tiling": true,
+    "crop_size": [
+      256,
+      256
+    ],
+    "partial_edge_tiles_retained": true,
+    "removed_constant_empty_tiles": {
+      "train": 200,
+      "val": 58,
+      "test": 56
+    },
+    "cross_split_exact_duplicates_after_correction": 0
   }
 }

@@ -1,0 +1,16 @@
+{
+  "status": "PASS_NO_DATA_WEIGHTS_OR_SECRET_PATTERNS",
+  "excluded_runtime_cache_files": [
+    "__pycache__\\models.cpython-312.pyc",
+    "third_party\\CoordAttention\\__pycache__\\coordatt.cpython-312.pyc",
+    "third_party\\ECANet\\__pycache__\\eca_module.cpython-312.pyc",
+    "third_party\\fastsdnet\\__pycache__\\fastsdnet.cpython-312.pyc",
+    "third_party\\fastsdnet\\common\\__pycache__\\attention.cpython-312.pyc",
+    "third_party\\fastsdnet\\common\\__pycache__\\conv.cpython-312.pyc",
+    "third_party\\fastsdnet\\common\\__pycache__\\special.cpython-312.pyc",
+    "third_party\\fastsdnet\\common\\__pycache__\\__init__.cpython-312.pyc",
+    "third_party\\SPNet\\models\\__pycache__\\resnet.cpython-312.pyc"
+  ],
+  "secret_pattern_matches": [],
+  "maximum_file_bytes": 3024608
+}

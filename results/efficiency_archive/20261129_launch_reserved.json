@@ -1,0 +1,12 @@
+{
+  "created": "2026-11-29T17:54:36.483384+08:00",
+  "identity": {
+    "pid": 25056,
+    "created_ms": 1795946075602,
+    "executable": "D:\\dev\\python.exe",
+    "command_line": "\"D:\\dev\\python.exe\" reports/paper_efficiency_five_v1_20261129.py run",
+    "parent_pid": 28060
+  },
+  "parent_pid": 28060,
+  "plan_sha256": "328c242cf5aa8b5b3ad05cb9458045d212631bdb4f2c8beb067eafef4f004cee"
+}

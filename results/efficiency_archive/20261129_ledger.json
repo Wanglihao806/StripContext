@@ -1,0 +1,568 @@
+{
+  "reserved": 26000,
+  "completed": 26000,
+  "limit": 26000,
+  "blocks": [
+    {
+      "label": "preconditioning_baseline_b16",
+      "forwards": 1000,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:54:40.848697+08:00",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block1:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:55:02.437785+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block1:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:55:10.709175+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block1:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:55:18.816699+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block1:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:55:26.809610+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block1:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:55:35.459312+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block2:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:55:43.643146+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block2:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:55:51.890111+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block2:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:00.163385+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block2:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:08.402293+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block2:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:16.513580+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block3:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:25.120566+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block3:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:33.447657+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block3:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:41.737109+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block3:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:49.767221+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block3:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:56:57.665210+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block4:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:57:05.815461+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block4:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:57:14.661636+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block4:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:57:23.006912+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block4:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:57:31.045252+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block4:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:57:39.463309+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block5:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:57:47.971946+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block5:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:57:56.520276+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block5:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:58:04.434641+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block5:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:58:13.016512+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B1:block5:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:58:21.595633+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block1:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:58:29.855024+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block1:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:58:40.976440+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block1:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:58:52.093643+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block1:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:59:03.097154+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block1:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:59:14.217415+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block2:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:59:25.187090+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block2:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:59:36.197425+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block2:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:59:47.236998+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block2:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T17:59:58.377393+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block2:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:00:09.446058+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block3:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:00:20.381663+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block3:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:00:31.381920+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block3:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:00:42.484319+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block3:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:00:53.467792+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block3:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:01:04.267193+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block4:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:01:15.240191+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block4:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:01:26.238041+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block4:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:01:37.015330+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block4:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:01:47.812591+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block4:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:01:58.846022+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block5:FSD_E3ECA",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:02:09.847526+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block5:FastSDNet",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:02:20.893951+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block5:FSD_StripContext",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:02:31.799615+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block5:FSD_E3SPM",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:02:42.866123+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    },
+    {
+      "label": "B16:block5:FSD_E3CoordAtt",
+      "forwards": 500,
+      "state": "completed",
+      "compute_process_check": {
+        "time": "2026-11-29T18:02:53.964691+08:00",
+        "returncode": 0,
+        "stdout": "25056, D:\\dev\\python.exe",
+        "stderr": ""
+      }
+    }
+  ]
+}

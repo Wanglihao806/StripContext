@@ -1,0 +1,7 @@
+{
+  "dataset": "DeepCrack",
+  "prepared_pairs": 7,
+  "verified_source_files": 14,
+  "limited_check": true,
+  "model_forwards": 0
+}

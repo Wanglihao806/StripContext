@@ -1,0 +1,37 @@
+{
+  "status": "PASS_CONSTANT_TILE_REMOVAL_AND_NO_EXACT_OVERLAP",
+  "created": "2026-11-28T17:12:23.489487+08:00",
+  "original_frozen_files": {
+    "plan.json": "54e27e729ae09e6e223db91cd6533a410bb2754938365d88c127e4acc4252761",
+    "split_manifest.json": "b9993e65bcf5b8c644ce6ed5d1d74049cc2050a563630352a629180f1e3cddea",
+    "source_audit.json": "ca11c106b18a7b1206be8a8f1f77c22f15d29c2f82b061b079ece855f41378cb",
+    "data_preparation.json": "316e6be51cb5fedd7a86f115cdafd8ed471231e170f45117c1f4663690e84278",
+    "frozen_protocol.json": "2d34bd1528853b477ff385a4b6676725bcbc9f013e3475ce9e60395961e1fa2c"
+  },
+  "rule": "Remove spatially constant RGB tiles consistently from train, val, test. Any such tile with a positive annotation blocks preparation. Keep the existing source-group partition and crop/resizing recipe. No model output or performance enters the rule.",
+  "removed_counts": {
+    "train": 200,
+    "val": 58,
+    "test": 56
+  },
+  "constant_rgb_counts": {
+    "[255, 255, 255]": 314
+  },
+  "new_counts": {
+    "train": 2231,
+    "val": 694,
+    "test": 696
+  },
+  "positive_counts": {
+    "train": 126,
+    "val": 34,
+    "test": 24
+  },
+  "decoded_pixel_overlap": 0,
+  "file_hash_overlap": 0,
+  "within_split_exact_duplicates": 0,
+  "source_partition_unchanged": true,
+  "raw_source_hashes_checked": true,
+  "model_forwards": 0,
+  "old_results_or_weights_read": false
+}

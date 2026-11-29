@@ -1,0 +1,7 @@
+{
+  "dataset": "AITEX",
+  "prepared_pairs": 10,
+  "verified_source_files": 7,
+  "limited_check": true,
+  "model_forwards": 0
+}

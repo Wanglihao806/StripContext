@@ -1,0 +1,22 @@
+{
+  "status": "PASS_COMPLETE_BOUNDED_FIVE_METHOD_BENCHMARK_RECOUNT",
+  "checked_at": "2026-11-29T18:05:23.509592",
+  "forwards": 26000,
+  "optimizer_updates": 0,
+  "accuracy_test_or_raw_cache_checkpoint_reads": 0,
+  "all_50_blocks_recomputed": true,
+  "balanced_position_order_verified": true,
+  "source_hashes_unchanged": true,
+  "all_measurements_retained": true,
+  "B1_stability_failed": [
+    "FastSDNet",
+    "FSD_StripContext",
+    "FSD_E3CoordAtt"
+  ],
+  "B16_all_timing_stable": true,
+  "launcher_pid": 28060,
+  "worker_pid": 25056,
+  "actual_process_exit_observed_via_CIM": true,
+  "result_sha256": "2344eedc3d26d0ba98b8a7fdbe96aae64dcbf75dc6fa566eea337fe89b1e4ca7",
+  "plan_sha256": "328c242cf5aa8b5b3ad05cb9458045d212631bdb4f2c8beb067eafef4f004cee"
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "batch": 1,
+    "model": "FastSDNet",
+    "p50_ms": 15.57505,
+    "p95_ms": 19.589495,
+    "cuda_p50_ms": 15.540863990783691,
+    "cuda_p95_ms": 19.562301731109617,
+    "block_p50_ms": [
+      15.6806,
+      17.23305,
+      15.240400000000001,
+      15.233,
+      15.07775
+    ],
+    "block_p50_ratio": 1.1429457312927989,
+    "max_within_block_CV": 0.20427958378861577,
+    "max_half_ratio": 1.0857344725599736,
+    "single_stable": false,
+    "streamed_images_s_mean": 64.9006880458832,
+    "streamed_images_s_sample_SD": 1.0498614519385139,
+    "block_streamed_images_s": [
+      64.59533958835844,
+      64.42564840469048,
+      66.19076828088079,
+      63.57445598702267,
+      65.71722796846362
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 48.73681640625,
+    "peak_reserved_MiB": 66.0
+  },
+  {
+    "batch": 1,
+    "model": "FSD_StripContext",
+    "p50_ms": 15.80715,
+    "p95_ms": 18.775474999999997,
+    "cuda_p50_ms": 15.782415866851807,
+    "cuda_p95_ms": 18.750067234039303,
+    "block_p50_ms": [
+      15.79785,
+      15.94015,
+      15.588450000000002,
+      15.6917,
+      15.98915
+    ],
+    "block_p50_ratio": 1.025704928969846,
+    "max_within_block_CV": 0.16752179039776965,
+    "max_half_ratio": 1.0159396052718932,
+    "single_stable": false,
+    "streamed_images_s_mean": 62.69756833837815,
+    "streamed_images_s_sample_SD": 1.9838308876373512,
+    "block_streamed_images_s": [
+      64.53232664624628,
+      64.34243558960272,
+      63.46531940794219,
+      60.399426845678896,
+      60.748333202420675
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 49.77978515625,
+    "peak_reserved_MiB": 68.0
+  },
+  {
+    "batch": 1,
+    "model": "FSD_E3SPM",
+    "p50_ms": 15.98245,
+    "p95_ms": 18.79249,
+    "cuda_p50_ms": 15.96295976638794,
+    "cuda_p95_ms": 18.769479084014893,
+    "block_p50_ms": [
+      15.5909,
+      15.6557,
+      15.94365,
+      16.1508,
+      16.59705
+    ],
+    "block_p50_ratio": 1.0645344399617727,
+    "max_within_block_CV": 0.13013303413855717,
+    "max_half_ratio": 1.0240456317538398,
+    "single_stable": true,
+    "streamed_images_s_mean": 62.4750576779967,
+    "streamed_images_s_sample_SD": 1.6885151278763415,
+    "block_streamed_images_s": [
+      65.07174941233703,
+      61.802439725471096,
+      63.207487331402326,
+      60.87833619750686,
+      61.41527572326621
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 49.81494140625,
+    "peak_reserved_MiB": 68.0
+  },
+  {
+    "batch": 1,
+    "model": "FSD_E3CoordAtt",
+    "p50_ms": 15.97905,
+    "p95_ms": 19.07013,
+    "cuda_p50_ms": 15.95464038848877,
+    "cuda_p95_ms": 19.04518404006958,
+    "block_p50_ms": [
+      16.2641,
+      15.574349999999999,
+      16.13135,
+      16.141199999999998,
+      15.95445
+    ],
+    "block_p50_ratio": 1.0442875625628036,
+    "max_within_block_CV": 0.1626264671098565,
+    "max_half_ratio": 1.0655067312561508,
+    "single_stable": false,
+    "streamed_images_s_mean": 60.52548223781068,
+    "streamed_images_s_sample_SD": 3.660233331880372,
+    "block_streamed_images_s": [
+      58.411185952390156,
+      62.55715573632071,
+      63.18137160439616,
+      55.07791831796003,
+      63.399779577986344
+    ],
+    "throughput_stable": false,
+    "peak_allocated_MiB": 49.77783203125,
+    "peak_reserved_MiB": 68.0
+  },
+  {
+    "batch": 1,
+    "model": "FSD_E3ECA",
+    "p50_ms": 15.9712,
+    "p95_ms": 18.790995,
+    "cuda_p50_ms": 15.947279930114746,
+    "cuda_p95_ms": 18.742854022979735,
+    "block_p50_ms": [
+      15.4441,
+      15.6935,
+      15.54335,
+      16.35745,
+      16.894849999999998
+    ],
+    "block_p50_ratio": 1.0939355482028734,
+    "max_within_block_CV": 0.11375239305021756,
+    "max_half_ratio": 1.0540299814314396,
+    "single_stable": true,
+    "streamed_images_s_mean": 63.4690922750853,
+    "streamed_images_s_sample_SD": 1.3099640214462491,
+    "block_streamed_images_s": [
+      61.739277562165356,
+      63.19003917719239,
+      65.3493223520332,
+      63.887215043854745,
+      63.179607240180815
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 49.76904296875,
+    "peak_reserved_MiB": 68.0
+  },
+  {
+    "batch": 16,
+    "model": "FastSDNet",
+    "p50_ms": 21.17925,
+    "p95_ms": 23.036550000000002,
+    "cuda_p50_ms": 21.110976219177246,
+    "cuda_p95_ms": 22.991039085388184,
+    "block_p50_ms": [
+      21.21505,
+      21.2872,
+      21.1672,
+      21.1428,
+      21.0437
+    ],
+    "block_p50_ratio": 1.011571159064233,
+    "max_within_block_CV": 0.042184263455594104,
+    "max_half_ratio": 1.0162328509122094,
+    "single_stable": true,
+    "streamed_images_s_mean": 763.351598623091,
+    "streamed_images_s_sample_SD": 8.750839627333576,
+    "block_streamed_images_s": [
+      751.192682707197,
+      759.9196527452158,
+      772.1075007203522,
+      771.5995613360044,
+      761.9385956066858
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 294.93994140625,
+    "peak_reserved_MiB": 446.0
+  },
+  {
+    "batch": 16,
+    "model": "FSD_StripContext",
+    "p50_ms": 21.72045,
+    "p95_ms": 23.841724999999997,
+    "cuda_p50_ms": 21.65667152404785,
+    "cuda_p95_ms": 23.784611225128174,
+    "block_p50_ms": [
+      21.83715,
+      21.5699,
+      21.56425,
+      22.202550000000002,
+      21.6625
+    ],
+    "block_p50_ratio": 1.0295999165285137,
+    "max_within_block_CV": 0.07085321134709198,
+    "max_half_ratio": 1.00921905987029,
+    "single_stable": true,
+    "streamed_images_s_mean": 759.1532374084983,
+    "streamed_images_s_sample_SD": 5.392746045149648,
+    "block_streamed_images_s": [
+      756.1638221359019,
+      757.0166871317455,
+      758.6863421853695,
+      768.5438831352171,
+      755.3554524542571
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 311.45166015625,
+    "peak_reserved_MiB": 464.0
+  },
+  {
+    "batch": 16,
+    "model": "FSD_E3SPM",
+    "p50_ms": 21.66555,
+    "p95_ms": 23.820134999999997,
+    "cuda_p50_ms": 21.602144241333008,
+    "cuda_p95_ms": 23.77219934463501,
+    "block_p50_ms": [
+      21.713,
+      21.664949999999997,
+      21.44885,
+      21.68355,
+      21.9045
+    ],
+    "block_p50_ratio": 1.0212435631747157,
+    "max_within_block_CV": 0.07554629355782636,
+    "max_half_ratio": 1.0073189186710385,
+    "single_stable": true,
+    "streamed_images_s_mean": 762.7171447546754,
+    "streamed_images_s_sample_SD": 7.744973144481083,
+    "block_streamed_images_s": [
+      759.747819755243,
+      751.8325507265534,
+      763.2355539544569,
+      772.8098448246132,
+      765.9599545125105
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 311.48681640625,
+    "peak_reserved_MiB": 464.0
+  },
+  {
+    "batch": 16,
+    "model": "FSD_E3CoordAtt",
+    "p50_ms": 21.91055,
+    "p95_ms": 24.15326,
+    "cuda_p50_ms": 21.845104217529297,
+    "cuda_p95_ms": 24.106141567230225,
+    "block_p50_ms": [
+      22.07795,
+      21.836199999999998,
+      21.8511,
+      21.8415,
+      21.96735
+    ],
+    "block_p50_ratio": 1.0110710654784258,
+    "max_within_block_CV": 0.08227217571100488,
+    "max_half_ratio": 1.0163694624062143,
+    "single_stable": true,
+    "streamed_images_s_mean": 759.9922594420979,
+    "streamed_images_s_sample_SD": 9.358987727603495,
+    "block_streamed_images_s": [
+      759.1137176545795,
+      750.4312576006081,
+      754.3884307367457,
+      775.0168099935124,
+      761.0110812250433
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 311.44970703125,
+    "peak_reserved_MiB": 464.0
+  },
+  {
+    "batch": 16,
+    "model": "FSD_E3ECA",
+    "p50_ms": 21.5963,
+    "p95_ms": 24.234614999999998,
+    "cuda_p50_ms": 21.52462387084961,
+    "cuda_p95_ms": 24.172317028045654,
+    "block_p50_ms": [
+      21.447200000000002,
+      21.75265,
+      21.72685,
+      21.185200000000002,
+      21.84265
+    ],
+    "block_p50_ratio": 1.0310334573192605,
+    "max_within_block_CV": 0.09247432442142126,
+    "max_half_ratio": 1.0164840761971792,
+    "single_stable": true,
+    "streamed_images_s_mean": 771.8398859282572,
+    "streamed_images_s_sample_SD": 11.480582606647458,
+    "block_streamed_images_s": [
+      761.4411167828428,
+      781.7432082027924,
+      778.1270433433784,
+      780.4484778888946,
+      757.4395834233779
+    ],
+    "throughput_stable": true,
+    "peak_allocated_MiB": 311.44091796875,
+    "peak_reserved_MiB": 464.0
+  }
+]

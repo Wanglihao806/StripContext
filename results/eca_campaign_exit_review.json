@@ -1,0 +1,17 @@
+{
+  "status": "PASS_COMPLETE_AND_REAL_EXIT",
+  "created": "2026-11-29T16:24:32.152643+08:00",
+  "returncode": 0,
+  "controller_identity": {
+    "pid": 12596,
+    "created_100ns": 134403926713452852
+  },
+  "controller_launcher": {
+    "pid": 39008,
+    "created_100ns": 134403926713207630
+  },
+  "worker_exit_receipts": 20,
+  "completed_study_sha256": "e0f8bcc5f80a6fc9125fddd6f5d872c2af5421636c3ba164bf7cf928ce4c0d42",
+  "analysis_sha256": "71112f257d3140a6015b94a0f5bf813ca048bf77e1eaadcf908dadf99f022592",
+  "no_auto_retry": true
+}
