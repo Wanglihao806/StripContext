@@ -2,7 +2,7 @@
 
 Research materials for **StripContext: Fusing Local and Directional Context for Surface Defect Segmentation**. StripContext projects the E3 decoder input of FastSDNet into a shared low-dimensional space, combines local and axis-wise depthwise filtering, and adds a zero-initialized residual update. The backbone, decoder and four-head objective are retained.
 
-This update corresponds to the five-method, five-dataset manuscript revision dated 29 November 2026. It extends the public base snapshot `02be266b4000dba72b5f749d4df53e3bc588ba08`. Packaging this folder does not publish it; the owner must upload the changed files to GitHub.
+Research materials for the five-method, five-dataset manuscript revision v10, dated 29 November 2026. The implementation and numerical records match public snapshot [`1c07b25`](https://github.com/Wanglihao806/StripContext/tree/1c07b25482484a7ac1698f923c607a77bea7e51e); this revision clarifies the reporting scope without changing results.
 
 ## Recompute the manuscript tables
 
@@ -23,7 +23,11 @@ The outputs are `table1.csv` through `table9.csv` and `paired_differences.csv`. 
 | 7–8 | FastSDNet and StripContext, three paired runs per additional dataset |
 | 9 | Full-network parameters, convolution-only MACs and measured four-head forward cost |
 
-The historical study identifier `main4` denotes four seeds, not four methods. The shared method-comparison seeds are 1261985776, 1927119363, 42 and 2026, reused retrospectively from earlier baseline and StripContext runs. Earlier experiments are retained as separate study groups. DeepCrack's manuscript group comprises the three largest paired test-IoU gains among six completed pairs; **all six** are retained as `DeepCrack_all6`. The selected seeds are 1567314912, 295510014 and 1308209787. All three corrected AITEX pairs (295510014, 1747911317 and 1159464494) are reported. These study groups may reuse runs and must not be combined as independent observations. The results are descriptive; test feedback informed model exploration and reporting choices.
+The historical identifier `main4` denotes four seeds, not four methods. Its shared KSDD2 seeds are 1261985776, 1927119363, 42 and 2026, reused retrospectively from earlier baseline and StripContext runs. All three corrected AITEX pairs (295510014, 1747911317 and 1159464494) are reported.
+
+**DeepCrack reporting scope.** Tables 7–8 summarize three paired runs: 1567314912, 295510014 and 1308209787. They were selected for the largest paired test-IoU gains among six completed pairs; the complete record is the `DeepCrack_all6` group in [`results/per_seed.csv`](results/per_seed.csv). The three-pair manuscript group is named `DeepCrack`.
+
+Historical and manuscript groups are kept separate and may reuse runs; do not combine them as independent observations. The results are descriptive; test feedback informed model exploration and reporting choices.
 
 ## Environment
 
