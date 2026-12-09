@@ -1,0 +1,2400 @@
+{
+  "status": "PASS",
+  "submission_date": "2026-12-09",
+  "manuscript_title": "StripContext: Enhancing FastSDNet with Local and Directional Context Fusion for Surface Defect Segmentation",
+  "source_sha256": "907b5bbdce6c6da23237f8b4407ad85437e3ee879c452f1ce3c8f5f57b19551a",
+  "scope": "Offline recomputation from saved measurements and exact comparison with the submission tables; no new training or inference.",
+  "tables": 11,
+  "numeric_cells_checked": 283,
+  "table_display_to_tex_label": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 10,
+    "8": 7,
+    "9": 8,
+    "10": 11,
+    "11": 9
+  },
+  "previous_public_snapshot": "82f386297722f5cd70f3a12c9c497df26918b344",
+  "existing_measurements_and_splits_unchanged": true,
+  "changed_existing_files": [
+    "README.md",
+    "generated/table1.csv",
+    "generated/table7.csv",
+    "generated/table8.csv",
+    "generated/table9.csv",
+    "models.py",
+    "tables.py"
+  ],
+  "unchanged_file_count": 76,
+  "model_compatibility_evidence": {
+    "report": "verification/v25_model_check.json",
+    "source_hashes_match_current_files": true,
+    "scope": "CPU construction and initial-state comparison only; no forward, backward, inference or training",
+    "rerun_in_this_update": false
+  },
+  "reproduction_scripts_sha256": {
+    "models.py": "ebec8f91866bb9f2678d0d22106e6d9fc5074eb20b08ce9bb28dcefcbf1959b4",
+    "tables.py": "b3163f48ad9c48edd130affb38a3590de8acae9a126c9c048b00f4515008d5ba",
+    "added_tables.py": "3614752a5750564be2f53da5b6b8ac726dbff4acfdaed4cdef6959959cc2fc07"
+  },
+  "generated_files_sha256": {
+    "initialization_early_validation.csv": "51b752887bb95400ecf7595628e4d75c46762afc5037e9108dd3c17ed0f8fcea",
+    "initialization_paired_differences.csv": "369001a0d6833302f351a93b76f5e1a37d6b327b1ee9dec9de0929787931cc60",
+    "initialization_per_seed.csv": "5c9d70d61a5d892b9b30d9b190aa10de3c21df4342977b8c1745c578a2f56b61",
+    "paired_differences.csv": "5788f2d67e57ce87017e5ddfd8ca6702aa284f8c47b0821082dbed0f0aa6e922",
+    "table1.csv": "a4e56a060959b75424feaf358d67674f4940ad246e1ded863ac029209cf7e308",
+    "table10.csv": "c65c5e088a56a932461490cd16385b3e042f7fda4a08a8e244206971895538c0",
+    "table11.csv": "c28a02a4f1f27bdad61b19ba637d0e2f81d46573f6b535ad60f012cb4a6240b4",
+    "table2.csv": "8a26405ee899bf1514609e3a816e953bedfddda06fec1efb6c6c0fb2b7ec4bff",
+    "table3.csv": "09dc82e0ffff9258b51bd0a2436379efbd2b8f0fd25ebf02f3cf5a1aeddcced0",
+    "table4.csv": "5618db325ec8a86d43e61e6592f4c2e166571051e05d0e86abb033c2c7efbcd2",
+    "table5.csv": "20a3fba5f78879f87aedc35ed304898cee897da0f707ec3ab381f91546b03d33",
+    "table6.csv": "87c9892b86a3a0455713c8cf8469a3429ef7c8fa755ad94b8a71349be3466d5d",
+    "table7.csv": "765705a5dd3e0981f6e49bf65503b1352913bc466d17e36d819b06ec09b206d8",
+    "table8.csv": "25bc6b4f52c8ab3c89dcc7f054983e89d0149f6354e8aab7c773bd8f71274095",
+    "table9.csv": "d3461c2f6918fd4b6aaefd9268b2aef4fb9cb9711a85447bf4e446c3df9231b7"
+  },
+  "checks": [
+    {
+      "table": 1,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "MSD"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "MSD"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "MSD"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "MSD"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "AITEX"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "AITEX"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "AITEX"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 1,
+      "row": [
+        "AITEX"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 2,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 3,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 4,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocal"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripAxes"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalRow"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripLocalColumn"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 5,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE1"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE1"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE1"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE1"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE1"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2E3"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2E3"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2E3"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2E3"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 6,
+      "row": [
+        "FSD_StripAtE2E3"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContextRandomInit"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContextRandomInit"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContextRandomInit"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContextRandomInit"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContextRandomInit"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContextRandomInit"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 7,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 8,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "KSDD1",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "DeepCrack",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "MSD",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 9,
+      "row": [
+        "AITEX",
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD2"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "KSDD1"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "DeepCrack"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "MSD"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "MSD"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "MSD"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "MSD"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "MSD"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "MSD"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "AITEX"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "AITEX"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "AITEX"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "AITEX"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "AITEX"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 10,
+      "row": [
+        "AITEX"
+      ],
+      "column": 6,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FastSDNet"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3SPM"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3CoordAtt"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_E3ECA"
+      ],
+      "column": 5,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 1,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 2,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 3,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 4,
+      "match": true
+    },
+    {
+      "table": 11,
+      "row": [
+        "FSD_StripContext"
+      ],
+      "column": 5,
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "scope": "CPU construction and initial-state comparison only; no forward, backward, inference or training",
+  "torch_version": "2.9.1+cu128",
+  "baseline_source_sha256": "8a4178c7126a0564ec3507cf6d528b6dbea0f0fbc6cbb2ca9c93be9bce7aff98",
+  "updated_source_sha256": "ebec8f91866bb9f2678d0d22106e6d9fc5074eb20b08ce9bb28dcefcbf1959b4",
+  "original_variants": [
+    {
+      "variant": "FastSDNet",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 66960
+    },
+    {
+      "variant": "FSD_StripContext",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 68256
+    },
+    {
+      "variant": "FSD_E3SPM",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 74288
+    },
+    {
+      "variant": "FSD_E3CoordAtt",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 67816
+    },
+    {
+      "variant": "FSD_E3ECA",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 66963
+    },
+    {
+      "variant": "FSD_StripLocal",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 68160
+    },
+    {
+      "variant": "FSD_StripAxes",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 68112
+    },
+    {
+      "variant": "FSD_StripLocalRow",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 68208
+    },
+    {
+      "variant": "FSD_StripLocalColumn",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 68208
+    },
+    {
+      "variant": "FSD_StripAtE1",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 67744
+    },
+    {
+      "variant": "FSD_StripAtE2",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 68256
+    },
+    {
+      "variant": "FSD_StripAtE2E3",
+      "seed": 42,
+      "same_parameters_buffers_and_rng": true,
+      "parameter_count": 69552
+    }
+  ],
+  "initialization_pairs": [
+    {
+      "seed": 1261985776,
+      "only_differing_tensor": "context.project.weight",
+      "random_weight_min": -0.2496824562549591,
+      "random_weight_max": 0.2488745152950287,
+      "other_parameters_buffers_and_rng_equal": true
+    },
+    {
+      "seed": 1927119363,
+      "only_differing_tensor": "context.project.weight",
+      "random_weight_min": -0.24863296747207642,
+      "random_weight_max": 0.24834764003753662,
+      "other_parameters_buffers_and_rng_equal": true
+    },
+    {
+      "seed": 42,
+      "only_differing_tensor": "context.project.weight",
+      "random_weight_min": -0.24990254640579224,
+      "random_weight_max": 0.2495017647743225,
+      "other_parameters_buffers_and_rng_equal": true
+    },
+    {
+      "seed": 2026,
+      "only_differing_tensor": "context.project.weight",
+      "random_weight_min": -0.24942731857299805,
+      "random_weight_max": 0.24973568320274353,
+      "other_parameters_buffers_and_rng_equal": true
+    }
+  ]
+}

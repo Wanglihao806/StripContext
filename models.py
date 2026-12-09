@@ -11,7 +11,7 @@ from third_party.ECANet.eca_module import eca_layer
 def up(x,size):return F.interpolate(x,size=size,mode='bilinear',align_corners=True)
 
 class StripContext(nn.Module):
-    def __init__(self):
+    def __init__(self, zero_init=True):
         super().__init__()
         self.reduce=nn.Conv2d(32,16,1,bias=False)
         self.local=nn.Conv2d(16,16,3,padding=1,groups=16,bias=False)
@@ -19,7 +19,8 @@ class StripContext(nn.Module):
         self.column=nn.Conv2d(16,16,(1,3),padding=(0,1),groups=16,bias=False)
         self.norm=nn.BatchNorm2d(16)
         self.project=nn.Conv2d(16,32,1,bias=False)
-        nn.init.zeros_(self.project.weight)
+        if zero_init:
+            nn.init.zeros_(self.project.weight)
     def forward(self,e3):
         z=self.reduce(e3)
         # Pool only one spatial axis; preserve location along the other axis.
@@ -69,7 +70,7 @@ BRANCHES = {
     "FSD_StripLocalRow": ("local", "row"),
     "FSD_StripLocalColumn": ("local", "column"),
 }
-VARIANTS = ("FastSDNet", "FSD_StripContext", "FSD_E3SPM", "FSD_E3CoordAtt", "FSD_E3ECA",
+VARIANTS = ("FastSDNet", "FSD_StripContext", "FSD_StripContextRandomInit", "FSD_E3SPM", "FSD_E3CoordAtt", "FSD_E3ECA",
             *BRANCHES, "FSD_StripAtE1", "FSD_StripAtE2", "FSD_StripAtE2E3")
 
 
@@ -85,6 +86,8 @@ class DecoderContext(nn.Module):
             torch.default_generator.manual_seed(seed + 7100009)
             if name in BRANCHES:
                 block = BranchSubset(BRANCHES[name])
+            elif name == "FSD_StripContextRandomInit":
+                block = StripContext(zero_init=False)
             elif name == "FSD_E3SPM":
                 block = SPM()
             elif name == "FSD_E3CoordAtt":

@@ -1,4 +1,4 @@
-"""Regenerate the paper's nine tables and paired descriptive statistics, offline."""
+"""Regenerate the paper's eleven tables and paired descriptive statistics, offline."""
 import argparse
 import csv
 import json
@@ -6,6 +6,7 @@ import math
 from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean, median, stdev
+from added_tables import generate as generate_added_tables
 
 ROOT = Path(__file__).resolve().parent
 MAIN = ["FastSDNet", "FSD_E3SPM", "FSD_E3CoordAtt", "FSD_E3ECA", "FSD_StripContext"]
@@ -43,7 +44,8 @@ def main(output):
 
     splits = []
     config = json.loads((ROOT / "configs/datasets.json").read_text())
-    for dataset, spec in config.items():
+    for dataset in ("KSDD2", "KSDD1", "DeepCrack", "MSD", "AITEX"):
+        spec = config[dataset]
         rows = load_csv(ROOT / "splits" / (dataset + ".csv"))
         counts = Counter(r["split"] for r in rows)
         test = counts["test"]
@@ -80,7 +82,7 @@ def main(output):
     metrics = ["IoU", "Dice", "smallR"]
     write("table6", ["model", *metrics, "parameters", "conv_MACs_M"],
           [[m, *summary("positions3", m, metrics), costs[m][0], f"{costs[m][1]/1e6:.6f}"] for m in PLACES])
-    for table, keys in [(7, OVERLAP), (8, ERRORS)]:
+    for table, keys in [(8, OVERLAP), (9, ERRORS)]:
         write(f"table{table}", ["dataset", "model", *keys],
               [[ds, m, *summary("DeepCrack_all6" if ds == "DeepCrack" else ds, m, keys)] for ds in ("KSDD1", "DeepCrack", "MSD", "AITEX")
                for m in ("FastSDNet", "FSD_StripContext")])
@@ -95,7 +97,9 @@ def main(output):
         assert len(blocks) in (4,5) and len(times) == len(blocks)*200
         rows.append([m, costs[m][0], f"{costs[m][1]/1e6:.6f}", f"{median(times):.3f}",
                      f"{percentile(times,.95):.3f}", f"{max(max(b[k]['allocated_MiB'] for k in ('single_peak','throughput_peak')) for b in blocks):.3f}"])
-    write("table9", ["model","parameters","conv_MACs_M","median_ms","P95_ms","peak_allocated_MiB"], rows)
+    write("table11", ["model","parameters","conv_MACs_M","median_ms","P95_ms","peak_allocated_MiB"], rows)
+
+    generate_added_tables(write)
 
     diffs = []
     for (study, model), other in groups.items():

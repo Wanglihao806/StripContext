@@ -1,0 +1,67 @@
+{
+  "KSDD2": {
+    "train_samples": 1865,
+    "positive_train_samples": 197,
+    "q25_pixels": 872.0,
+    "q75_pixels": 4509.0,
+    "input_h": 512,
+    "input_w": 256,
+    "training_bin_counts": {
+      "lower_quartile": 50,
+      "middle_half": 98,
+      "upper_quartile": 49
+    }
+  },
+  "KSDD1": {
+    "train_samples": 200,
+    "positive_train_samples": 25,
+    "q25_pixels": 489.0,
+    "q75_pixels": 1139.0,
+    "input_h": 640,
+    "input_w": 256,
+    "training_bin_counts": {
+      "lower_quartile": 7,
+      "middle_half": 12,
+      "upper_quartile": 6
+    }
+  },
+  "DeepCrack": {
+    "train_samples": 231,
+    "positive_train_samples": 231,
+    "q25_pixels": 1356.5,
+    "q75_pixels": 5218.5,
+    "input_h": 512,
+    "input_w": 256,
+    "training_bin_counts": {
+      "lower_quartile": 58,
+      "middle_half": 115,
+      "upper_quartile": 58
+    }
+  },
+  "MSD": {
+    "train_samples": 773,
+    "positive_train_samples": 773,
+    "q25_pixels": 116.0,
+    "q75_pixels": 1322.0,
+    "input_h": 288,
+    "input_w": 512,
+    "training_bin_counts": {
+      "lower_quartile": 194,
+      "middle_half": 386,
+      "upper_quartile": 193
+    }
+  },
+  "AITEX": {
+    "train_samples": 2231,
+    "positive_train_samples": 126,
+    "q25_pixels": 162.5,
+    "q75_pixels": 3580.5,
+    "input_h": 512,
+    "input_w": 256,
+    "training_bin_counts": {
+      "lower_quartile": 32,
+      "middle_half": 62,
+      "upper_quartile": 32
+    }
+  }
+}

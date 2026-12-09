@@ -1,0 +1,31 @@
+{
+  "created": "2026-12-01T12:35:07.753138+08:00",
+  "design": "Exploratory descriptive stratification of existing predictions, fixed before computing subgroup outcomes.",
+  "datasets": [
+    "KSDD2",
+    "KSDD1",
+    "DeepCrack",
+    "MSD",
+    "AITEX"
+  ],
+  "models": [
+    "FastSDNet",
+    "FSD_StripContext"
+  ],
+  "thresholds": "25th and 75th percentiles of positive TRAINING image/tile total foreground area after the original nearest-neighbor resize, NumPy linear quantile. Zero-area training samples excluded.",
+  "bins": "0 < area <= Q25; Q25 < area <= Q75; area > Q75. Normal test images are a separate group.",
+  "unit": "whole image, or AITEX tile; not connected components or individual defects",
+  "metrics": "pooled foreground IoU, Dice, pixel recall, complete-miss image/tile count; report sample counts and GT pixel counts. Normal false positives separately.",
+  "aggregation": "mean and sample SD across exactly the manuscript runs; within-seed paired StripContext-minus-FastSDNet differences; no significance claim",
+  "interpretation": "Area strata use their own thresholds and do not redefine the manuscript smallR metric. Area association cannot establish a causal effect of shape or texture.",
+  "no_model_forward": true,
+  "script_sha256": "91fbce97aa5c7564cb671165ac7eda7f8aa17ffdbc21996bcc7b2802999ea0df",
+  "source_review_sha256": "45a479b6ea436747a356466c1892ca72d73694fb49b7a1558f36c73bdee5d8ea",
+  "manifests": {
+    "KSDD2": "3dfeaf8de6a776fec6fcedab7004f7cdbd2a429332e544488a6eecc0ee262e68",
+    "KSDD1": "b3fa2ef37672630649bc6ca9b91961b6d7413862c98e77ef9ad91c4114e52491",
+    "DeepCrack": "55c2d2170f7b2b5e2aa418a673cdee2987b02adc75b447b9ef2990a7dc090f08",
+    "MSD": "8b1a1fc80efafa122f92e7ac6432623870ef890d0626148b16d64a707d374b65",
+    "AITEX": "3ffd311cde851d55710f4c7b3ca1b2120ebfd2195f38398d8c3db95961ebdfc8"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "KSDD2",
+  "models": [
+    "FSD_StripContextRandomInit"
+  ],
+  "seeds": [
+    1261985776,
+    1927119363,
+    42,
+    2026
+  ],
+  "epochs": 200,
+  "batch_size": 16,
+  "input_h_w": [
+    512,
+    256
+  ],
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0
+  },
+  "scheduler": {
+    "name": "CosineAnnealingLR",
+    "T_max": 200,
+    "eta_min": 1e-05
+  },
+  "loss": "original train_baselines.model_loss(fastsdnet): CE/Dice .5/.5; four heads1/.2/.2/.2; FP32 reductions",
+  "augmentation": "independent vertical and horizontal flip p=.3",
+  "precision": "BF16 autocast; FP32 parameters/optimizer",
+  "selection": "strict val pooled foreground IoU improvement >1e-8, earliest ties",
+  "early_stop": false,
+  "test_batch_size": 16,
+  "initialization": "Original module constructor without zero overwrite of output projection. Default Conv2d weights uniform[-0.25,0.25]. All other state and global RNG matched to original per seed.",
+  "small_area": 872,
+  "small_upper_inclusive": false,
+  "claim": "Four-seed paired projection-initialization ablation under existing KSDD2 protocol. All runs retained; descriptive evidence on the existing split."
+}
